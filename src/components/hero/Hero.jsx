@@ -34,7 +34,7 @@ const workspaceSkills = [
 ];
 
 const workspaceStats = [
-  { value: "9+", label: "Months Experience", Icon: Code2 },
+  { value: "1+ year", label: "Including internship", Icon: Code2 },
   { value: "6+", label: "Projects Completed", Icon: Rocket },
   { value: "100%", label: "Client Satisfaction", Icon: Star },
   { value: "Perf.", label: "Optimized", Icon: Zap },

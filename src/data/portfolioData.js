@@ -23,7 +23,7 @@ export const aboutMilestones = [
 ];
 
 export const stats = [
-  ["9+", "Months Experience"],
+  ["1+ year", "Including internship"],
   ["3+", "Major Projects"],
   ["Frontend", "Developer"],
   ["MERN", "Stack"],

@@ -21,8 +21,8 @@ const aboutTimeline = [
   },
   {
     Icon: UserRound,
-    title: "9 Months Professional Experience",
-    text: "6 months internship + 3 months full-time working on real products.",
+    title: "1+ Year Including Internship",
+    text: "Internship from Sep 2025 to Mar 2026, full-time since Mar 2026.",
   },
 ];
 const statIcons = [CalendarDays, FolderCheck, Code2, Atom];
