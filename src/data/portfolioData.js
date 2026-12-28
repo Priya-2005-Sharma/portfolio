@@ -60,20 +60,20 @@ export const featuredSkills = [
   "Express.js",
 ];
 
-// Skill values map to Tailwind width classes in components/ui/styles.js.
+// Skills grouped by area, without self-assessed scores.
 export const skillGroups = [
   {
     title: "Frontend",
     icon: Code2,
-    skills: [["React", 92], ["Next.js", 88], ["JavaScript", 90], ["HTML5", 95], ["CSS3", 92], ["Material UI", 85]],
+    skills: ["React", "Next.js", "JavaScript", "HTML5", "CSS3", "Material UI"],
   },
-  { title: "Backend", icon: Server, skills: [["Node.js", 80], ["Express.js", 78]] },
-  { title: "Database", icon: Database, skills: [["MongoDB", 82], ["MySQL", 78]] },
-  { title: "Tools", icon: Wrench, skills: [["Git", 88], ["GitHub", 90], ["Vercel", 85], ["Netlify", 82]] },
+  { title: "Backend", icon: Server, skills: ["Node.js", "Express.js"] },
+  { title: "Database", icon: Database, skills: ["MongoDB", "MySQL"] },
+  { title: "Tools", icon: Wrench, skills: ["Git", "GitHub", "Vercel", "Netlify"] },
   {
     title: "Concepts",
     icon: Laptop,
-    skills: [["Responsive Design", 92], ["REST APIs", 85], ["Component Architecture", 88]],
+    skills: ["Responsive Design", "REST APIs", "Component Architecture"],
   },
 ];
 
