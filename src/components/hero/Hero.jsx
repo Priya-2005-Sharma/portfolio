@@ -7,6 +7,7 @@ import {
   Code2,
   Coffee,
   Database,
+  Download,
   ExternalLink,
   Keyboard,
   Leaf,
@@ -294,7 +295,15 @@ const Hero = () => {
               <ArrowRight className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
             </a>
             <a
-              className={`hero-seq-up hero-delay-7 ${buttonBase} border border-white/10 bg-transparent text-white/82 hover:-translate-y-1 hover:scale-[1.02] hover:border-cyan-300/50 hover:bg-white/10 hover:text-cyan-200`}
+              className={`hero-seq-up hero-delay-7 ${buttonBase} border border-white/15 bg-white/[0.04] text-white/86 backdrop-blur-md hover:-translate-y-1 hover:scale-[1.02] hover:border-cyan-300/50 hover:bg-white/10 hover:text-cyan-200`}
+              href="/resume/Priya_Sharma_Resume.pdf"
+              download
+            >
+              <Download className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
+              Download Resume
+            </a>
+            <a
+              className={`hero-seq-up hero-delay-7 ${buttonBase} border border-white/10 bg-transparent text-white/82 hover:-translate-y-1 hover:scale-[1.02] hover:border-cyan-300/50 hover:bg-white/10 hover:text-cyan-200 min-[390px]:col-span-2 md:col-span-1`}
               href="#contact"
               onClick={(e) => handleSectionScroll(e, "contact")}
             >

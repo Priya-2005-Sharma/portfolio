@@ -89,7 +89,8 @@ export const projects = [
   {
     title: "Wanderlust Travel Listing Platform",
     image: wanderlustImage,
-  githubUrl: "https://github.com/Priya-2005-Sharma/Wanderlust",
+    liveUrl: "https://wanderlust-lilac-nine.vercel.app/",
+    githubUrl: "https://github.com/Priya-2005-Sharma/Wanderlust",
     description: "A full-stack travel listing platform where users browse, list, and review stays.",
     tags: ["Node.js", "Express.js", "MongoDB", "EJS", "Bootstrap"],
   },
