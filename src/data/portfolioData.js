@@ -92,8 +92,8 @@ export const projects = [
     image: schoolImage,
     liveUrl: "https://nextjs-schools.onrender.com",
   githubUrl: "https://github.com/Priya-2005-Sharma/nextjs-schools",
-    description: "A role-based dashboard to manage students, classes, attendance and schedules.",
-    tags: ["Next.js", "React", "MySQL", "Tailwind CSS"],
+    description: "A small Next.js app for adding schools through a form with image upload and browsing them as cards.",
+    tags: ["Next.js", "React", "PostgreSQL", "CSS Modules"],
   },
   {
     title: "Weather App",
