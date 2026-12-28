@@ -1,16 +1,53 @@
-# React + Vite
+# Priya Sharma – Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio: a single-page React site with my experience, skills, projects, education and contact details.
 
-Currently, two official plugins are available:
+**Live:** https://portfolio-lovat-delta-91.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
 
-## React Compiler
+- React 19 and Vite 8
+- Tailwind CSS 4, through the `@tailwindcss/vite` plugin
+- Framer Motion for scroll and entrance animations
+- Lucide React for icons
+- ESLint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Running locally
 
-## Expanding the ESLint configuration
+You need Node.js 20.19+ or 22.12+.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/Priya-2005-Sharma/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the Vite dev server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Run ESLint |
+
+There are no environment variables and no automated tests.
+
+## Project structure
+
+```
+src/
+  App.jsx              Page layout; sections are lazy-loaded behind skeletons
+  components/
+    hero/              Landing section
+    layout/            Navbar and footer
+    sections/          About, Skills, Projects, Experience, Education, ...
+    ui/                Shared pieces: headings, skeletons, class strings
+  data/portfolioData.js  Projects, education, achievements and contact links
+  hooks/               Initial loading state
+  utils/motion.js      Shared Framer Motion variants
+public/                Images, resume PDF and other static files
+```
+
+## Updating content
+
+Most text lives in `src/data/portfolioData.js`. To add a project, add an entry to `projects`; `image` and `liveUrl` are optional, and the card leaves out the "Live Demo" button when there is no `liveUrl`. Some section-specific text, such as job dates, is defined at the top of its component in `src/components/sections/`.
