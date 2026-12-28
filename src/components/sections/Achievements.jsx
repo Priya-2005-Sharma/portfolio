@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Award, Briefcase, CalendarDays, ChevronRight, Code2, LineChart, Rocket, Sparkles, Star, Trophy } from "lucide-react";
+import { Award, Briefcase, CalendarDays, ChevronRight, Code2, GraduationCap, LineChart, Rocket, Sparkles, Star, Trophy } from "lucide-react";
 import { achievements } from "../../data/portfolioData";
 import { cardReveal, leftReveal, rightReveal, staggerChildren, viewportOnce } from "../../utils/motion";
 import PatternLayer from "../ui/PatternLayer";
@@ -7,13 +7,19 @@ import SectionHeading from "../ui/SectionHeading";
 import { sectionClass } from "../ui/styles";
 
 const achievementIcons = {
+  "Employee of the Year": Trophy,
   "Certificate of Recognition": Award,
   "Internship Completion": Briefcase,
   "Full Stack Projects": Code2,
-  "Academic Excellence": Trophy,
+  "Academic Excellence": GraduationCap,
 };
 
 const achievementMeta = {
+  "Employee of the Year": {
+    detail: "Anslation",
+    DetailIcon: Star,
+    accent: "purple",
+  },
   "Certificate of Recognition": {
     detail: "2026",
     DetailIcon: CalendarDays,
@@ -37,7 +43,7 @@ const achievementMeta = {
 };
 
 const achievementStats = [
-  { value: "4+", label: "Achievements", Icon: Star, tone: "text-cyan-200 border-cyan-300/25 bg-cyan-300/10" },
+  { value: "5", label: "Achievements", Icon: Star, tone: "text-cyan-200 border-cyan-300/25 bg-cyan-300/10" },
   { value: "100%", label: "Growth Mindset", Icon: LineChart, tone: "text-blue-200 border-blue-300/25 bg-blue-300/10" },
   { value: "Always", label: "Learning", Icon: Sparkles, tone: "text-cyan-200 border-cyan-300/25 bg-cyan-300/10" },
   { value: "On a", label: "Mission", Icon: Rocket, tone: "text-purple-200 border-purple-300/25 bg-purple-300/10" },
@@ -80,7 +86,7 @@ const Achievements = () => {
         Recognition and results that mark my growth as a developer.
       </SectionHeading>
       <motion.div
-        className="relative grid grid-cols-1 gap-5 pl-10 md:grid-cols-2 md:auto-rows-fr md:gap-5 md:pl-0 lg:grid-cols-4 lg:auto-rows-auto"
+        className="relative grid grid-cols-1 gap-5 pl-10 md:grid-cols-2 md:auto-rows-fr md:gap-5 md:pl-0 lg:grid-cols-5 lg:auto-rows-auto"
         variants={staggerChildren}
         initial="hidden"
         whileInView="visible"
@@ -99,7 +105,7 @@ const Achievements = () => {
           return (
           <motion.article
             key={title}
-            className={`group premium-hover-lift relative flex min-h-0 items-start gap-3.5 overflow-visible rounded-[28px] border bg-white/[0.035] p-[18px] shadow-[0_18px_48px_rgba(0,0,0,0.22)] backdrop-blur-xl transition duration-300 md:h-full md:min-h-[240px] md:gap-0 md:overflow-hidden md:p-6 md:shadow-[0_22px_60px_rgba(0,0,0,0.22)] lg:h-auto lg:min-h-[230px] lg:flex-col lg:p-6 ${
+            className={`group premium-hover-lift relative flex min-h-0 items-start gap-3.5 overflow-visible rounded-[28px] border bg-white/[0.035] p-[18px] shadow-[0_18px_48px_rgba(0,0,0,0.22)] backdrop-blur-xl transition duration-300 md:last:col-span-2 lg:last:col-span-1 md:h-full md:min-h-[240px] md:gap-0 md:overflow-hidden md:p-6 md:shadow-[0_22px_60px_rgba(0,0,0,0.22)] lg:h-auto lg:min-h-[230px] lg:flex-col lg:p-6 ${
               isPurple
                 ? "border-purple-300/16 hover:border-purple-300/30 hover:shadow-[0_28px_70px_rgba(0,0,0,0.26),0_0_36px_rgba(168,85,247,0.12)]"
                 : "border-cyan-300/14 hover:border-cyan-300/25 hover:shadow-[0_28px_70px_rgba(0,0,0,0.26),0_0_36px_rgba(34,211,238,0.1)]"

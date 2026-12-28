@@ -59,7 +59,7 @@ export const HeroSkeleton = memo(function HeroSkeleton() {
 });
 
 export const SectionBlockSkeleton = memo(function SectionBlockSkeleton({ type = "cards" }) {
-  const cardCount = type === "contact" ? 3 : type === "achievements" ? 4 : 3;
+  const cardCount = type === "contact" ? 3 : type === "achievements" ? 5 : 3;
 
   return (
     <section className={`${sectionClass} py-14 md:py-20 lg:py-24`}>

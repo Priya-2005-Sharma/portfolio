@@ -117,6 +117,7 @@ export const education = [
 ];
 
 export const achievements = [
+  ["Employee of the Year", "Awarded by Anslation Media LLC."],
   ["Certificate of Recognition", "Awarded for outstanding contribution during my internship."],
   ["Internship Completion", "Successfully completed a 6-month frontend internship at Anslation."],
   ["Full Stack Projects", "Designed and shipped 3+ full stack applications end to end."],
