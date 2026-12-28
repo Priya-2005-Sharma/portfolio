@@ -11,6 +11,17 @@ import { sectionClass } from "../ui/styles";
 const ProjectImage = ({ project }) => {
   const [isLoaded, setIsLoaded] = useState(false);
 
+  if (!project.image) {
+    return (
+      <div
+        className="flex h-32 items-center justify-center border-b border-white/10 bg-gradient-to-br from-cyan-400/15 via-blue-500/10 to-purple-500/15 text-cyan-200 sm:h-[220px]"
+        aria-hidden="true"
+      >
+        <Code2 className="h-10 w-10 sm:h-14 sm:w-14" strokeWidth={1.5} />
+      </div>
+    );
+  }
+
   return (
     <div className="relative h-32 overflow-hidden sm:h-[220px]">
       {!isLoaded && <Skeleton className="absolute inset-0 z-10 rounded-none" />}
@@ -70,7 +81,7 @@ const Projects = () => {
 
       <motion.div
         ref={carouselRef}
-        className="no-scrollbar -mx-6 flex snap-x snap-mandatory scroll-smooth items-stretch gap-4 overflow-x-auto px-4 sm:mx-0 sm:grid sm:grid-cols-1 sm:gap-6 sm:overflow-visible sm:px-0 sm:[scroll-snap-type:none] md:-mx-6 md:flex md:snap-x md:snap-mandatory md:gap-6 md:overflow-x-auto md:px-6 md:scroll-px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-7 lg:overflow-visible lg:px-0 lg:[scroll-snap-type:none]"
+        className="no-scrollbar -mx-6 flex snap-x snap-mandatory scroll-smooth items-stretch gap-4 overflow-x-auto px-4 sm:mx-0 sm:grid sm:grid-cols-1 sm:gap-6 sm:overflow-visible sm:px-0 sm:[scroll-snap-type:none] md:-mx-6 md:flex md:snap-x md:snap-mandatory md:gap-6 md:overflow-x-auto md:px-6 md:scroll-px-6 lg:mx-0 lg:grid lg:grid-cols-2 lg:gap-7 lg:overflow-visible lg:px-0 lg:[scroll-snap-type:none]"
         variants={staggerChildren}
         initial="hidden"
         whileInView="visible"

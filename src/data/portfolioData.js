@@ -78,7 +78,15 @@ export const skillGroups = [
 ];
 
 // Project card content and images for the featured projects grid.
+// image and liveUrl are optional; cards fall back to a plain cover and hide the live link.
 export const projects = [
+  {
+    title: "TradeNest Stock Trading Simulator",
+    liveUrl: "https://tradenest-1-t1nv.onrender.com/",
+    githubUrl: "https://github.com/Priya-2005-Sharma/Tradenest",
+    description: "A full-stack demo trading platform with simulated market data: orders, holdings, watchlist and funds, with JWT auth in HTTP-only cookies, Zod validation and API tests.",
+    tags: ["React 18", "Vite", "Express", "MongoDB", "JWT", "Zod"],
+  },
   {
     title: "Wanderlust Travel Listing Platform",
     image: wanderlustImage,
