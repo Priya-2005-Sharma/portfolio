@@ -15,12 +15,12 @@ const achievementIcons = {
 
 const achievementMeta = {
   "Certificate of Recognition": {
-    detail: "2024",
+    detail: "2026",
     DetailIcon: CalendarDays,
     accent: "cyan",
   },
   "Internship Completion": {
-    detail: "2024",
+    detail: "2026",
     DetailIcon: CalendarDays,
     accent: "purple",
   },
