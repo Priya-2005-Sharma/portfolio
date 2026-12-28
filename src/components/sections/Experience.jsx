@@ -13,7 +13,7 @@ import { sectionClass } from "../ui/styles";
 const experiences = [
   {
     Icon: Briefcase,
-    title: "Frontend Developer",
+    title: "Software Developer",
     company: "Anslation",
     duration: "15 Mar 2026 – Present",
     note: "Full-time role till date",

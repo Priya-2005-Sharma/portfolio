@@ -11,7 +11,7 @@ import { glassCard, sectionClass } from "../ui/styles";
 const aboutTimeline = [
   {
     Icon: Briefcase,
-    title: "Frontend Developer at Anslation",
+    title: "Software Developer at Anslation",
     text: "Building production-ready web interfaces with React & Next.js.",
   },
   {
@@ -46,7 +46,7 @@ const About = () => {
           </>
         }
       >
-        A frontend developer focused on building fast, accessible, and beautiful web experiences.
+        A software developer focused on building fast, accessible, and beautiful web experiences.
       </SectionHeading>
 
       <motion.div
@@ -94,7 +94,7 @@ const About = () => {
 
         <motion.div className="flex w-full min-w-0 flex-col gap-5 sm:gap-8 lg:-ml-4 xl:-ml-6" variants={leftReveal}>
           <p className="m-0 max-w-2xl text-[15px] leading-7 text-white/70">
-            I&apos;m Priya Sharma, a frontend developer who loves transforming complex
+            I&apos;m Priya Sharma, a software developer who loves transforming complex
             problems into intuitive, elegant interfaces. My journey blends a strong
             computer science foundation with hands-on product development, shipping
             real features used by real people.

@@ -16,7 +16,7 @@ import weatherImage from "../assets/projects/weather-app.png";
 
 // Centralized portfolio content keeps section components focused on rendering only.
 export const aboutMilestones = [
-  [Briefcase, "Frontend Developer at Anslation", "Building production interfaces with React & Next.js."],
+  [Briefcase, "Software Developer at Anslation", "Building production interfaces with React & Next.js."],
   [GraduationCap, "BCA Graduate", "Bachelor of Computer Applications, JB Knowledge Park."],
   [Award, "Certificate of Recognition", "Recognized for outstanding contribution during internship."],
 ];

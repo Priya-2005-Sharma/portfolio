@@ -19,10 +19,9 @@ import {
 } from "lucide-react";
 
 const roles = [
-  "Full Stack Developer",
-  "Frontend Developer",
-  "UI Engineer",
-
+  "React.js",
+  "JavaScript",
+  "Full-Stack Development",
 ];
 
 const workspaceSkills = [
@@ -249,10 +248,10 @@ const Hero = () => {
             />
             <div>
               <p className="m-0 mb-1 hidden text-lg font-medium text-white/68 md:block">
-                Frontend Developer
+                Software Developer
               </p>
               <span className="font-sans text-[clamp(25px,7vw,32px)] font-semibold text-white md:hidden">
-                Full Stack Developer
+                Software Developer
               </span>
               <span className="hidden font-mono text-[clamp(24px,6vw,34px)] text-cyan-300 md:inline sm:text-[clamp(28px,5vw,38px)] lg:text-[clamp(21px,2vw,28px)]">
                 {roles[currentRole]}
