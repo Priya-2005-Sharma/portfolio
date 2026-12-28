@@ -67,7 +67,7 @@ export const skillGroups = [
     skills: ["React", "Next.js", "JavaScript", "HTML5", "CSS3", "Material UI"],
   },
   { title: "Backend", icon: Server, skills: ["Node.js", "Express.js"] },
-  { title: "Database", icon: Database, skills: ["MongoDB", "MySQL"] },
+  { title: "Database", icon: Database, skills: ["MongoDB", "PostgreSQL"] },
   { title: "Tools", icon: Wrench, skills: ["Git", "GitHub", "Vercel", "Netlify"] },
   {
     title: "Concepts",
@@ -81,6 +81,7 @@ export const skillGroups = [
 export const projects = [
   {
     title: "TradeNest Stock Trading Simulator",
+    liveUrl: "https://tradenest-1-t1nv.onrender.com/",
     githubUrl: "https://github.com/Priya-2005-Sharma/Tradenest",
     description: "A full-stack demo trading platform with simulated market data: orders, holdings, watchlist and funds, with JWT auth in HTTP-only cookies, Zod validation and API tests.",
     tags: ["React 18", "Vite", "Express", "MongoDB", "JWT", "Zod"],
@@ -101,7 +102,8 @@ export const projects = [
   {
     title: "Weather App",
     image: weatherImage,
-     githubUrl: "https://github.com/Priya-2005-Sharma/weather",
+    liveUrl: "https://glass-weather-app-eta.vercel.app/",
+    githubUrl: "https://github.com/Priya-2005-Sharma/weather",
     description: "A responsive weather app with live forecasts and a clean, glanceable UI.",
     tags: ["React", "JavaScript", "REST API", "CSS3"],
   },
