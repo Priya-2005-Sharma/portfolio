@@ -12,7 +12,6 @@ import {
 } from "lucide-react";
 import aboutImage from "../assets/priya-about.png";
 import wanderlustImage from "../assets/projects/wanderlust.png";
-import schoolImage from "../assets/projects/school-management.png";
 import weatherImage from "../assets/projects/weather-app.png";
 
 // Centralized portfolio content keeps section components focused on rendering only.
@@ -95,7 +94,6 @@ export const projects = [
   },
   {
     title: "Next.js School Management System",
-    image: schoolImage,
   githubUrl: "https://github.com/Priya-2005-Sharma/nextjs-schools",
     description: "A small Next.js app for adding schools through a form with image upload and browsing them as cards.",
     tags: ["Next.js", "React", "PostgreSQL", "CSS Modules"],
